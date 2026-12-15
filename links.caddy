@@ -1,0 +1,6 @@
+# links.caiob.com.br (repositório caiob-links). Vai para /opt/borda/sites na VPS.
+links.caiob.com.br {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000; includeSubDomains"
+	reverse_proxy links-site-1:8080
+}
