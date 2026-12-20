@@ -1,5 +1,7 @@
 # links.caiob.com.br (repositório caiob-links). Vai para /opt/borda/sites na VPS.
 links.caiob.com.br {
+	# Corta quem não chega pela Cloudflare (snippet so_cloudflare no Caddyfile da borda, desde 20/12/2026).
+	import so_cloudflare
 	encode zstd gzip
 	header Strict-Transport-Security "max-age=31536000; includeSubDomains"
 	reverse_proxy links-site-1:8080
