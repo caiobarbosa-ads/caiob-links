@@ -1,6 +1,6 @@
 // Português no HTML; o inglês troca os textos marcados com data-i18n.
 const en = {
-  focus: 'Infrastructure, reliability and automation.',
+  focus: 'Cloud, CI/CD, Kubernetes and SRE.',
   place: 'Goiânia, Brazil',
   save: 'Save contact',
   qr: 'Show QR code',

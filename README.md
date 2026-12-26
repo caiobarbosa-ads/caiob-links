@@ -1,8 +1,8 @@
 # links.caiob.com.br
 
-Página de links de Caio Barbosa, DevOps & Cloud Engineer: carreira, GitHub, LinkedIn e e-mail num só endereço, em português e inglês.
+Página de links de Caio Barbosa, Cloud DevOps Engineer & AI Builder: carreira, GitHub, LinkedIn e e-mail num só endereço, em português e inglês.
 
-*Link page of Caio Barbosa, DevOps & Cloud Engineer. Plain HTML, CSS and JavaScript, served by Caddy in a read-only container behind Cloudflare.*
+*Link page of Caio Barbosa, Cloud DevOps Engineer & AI Builder. Plain HTML, CSS and JavaScript, served by Caddy in a read-only container behind Cloudflare.*
 
 ## Arquitetura
 
